@@ -1,0 +1,199 @@
+{
+  "tflite": {
+    "model": {
+      "inputs": [
+        {
+          "name": "serving_default_keras_tensor:0",
+          "shape": [
+            1,
+            64
+          ],
+          "shape_signature": [
+            -1,
+            64
+          ],
+          "dtype": "<class 'numpy.float32'>"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "StatefulPartitionedCall_1:0",
+          "shape": [
+            1,
+            8
+          ],
+          "shape_signature": [
+            -1,
+            8
+          ],
+          "dtype": "<class 'numpy.float32'>"
+        }
+      ]
+    },
+    "quantized_model": {
+      "inputs": [
+        {
+          "name": "serving_default_keras_tensor:0",
+          "shape": [
+            1,
+            64
+          ],
+          "shape_signature": [
+            -1,
+            64
+          ],
+          "dtype": "<class 'numpy.float32'>"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "StatefulPartitionedCall_1:0",
+          "shape": [
+            1,
+            8
+          ],
+          "shape_signature": [
+            -1,
+            8
+          ],
+          "dtype": "<class 'numpy.float32'>"
+        }
+      ]
+    }
+  },
+  "random_forest": {
+    "accuracy": 0.9321136254212807,
+    "classes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "feature_count": 64,
+    "classification_report": {
+      "1": {
+        "precision": 0.9826589595375722,
+        "recall": 0.9912536443148688,
+        "f1-score": 0.9869375907111756,
+        "support": 343.0
+      },
+      "2": {
+        "precision": 0.9472140762463344,
+        "recall": 0.9728915662650602,
+        "f1-score": 0.9598811292719168,
+        "support": 332.0
+      },
+      "3": {
+        "precision": 0.9054441260744985,
+        "recall": 0.9159420289855073,
+        "f1-score": 0.9106628242074928,
+        "support": 345.0
+      },
+      "4": {
+        "precision": 0.8864864864864865,
+        "recall": 0.9507246376811594,
+        "f1-score": 0.9174825174825175,
+        "support": 345.0
+      },
+      "5": {
+        "precision": 0.9373134328358209,
+        "recall": 0.9101449275362319,
+        "f1-score": 0.9235294117647059,
+        "support": 345.0
+      },
+      "6": {
+        "precision": 0.9361702127659575,
+        "recall": 0.8850574712643678,
+        "f1-score": 0.9098966026587888,
+        "support": 348.0
+      },
+      "7": {
+        "precision": 1.0,
+        "recall": 0.3684210526315789,
+        "f1-score": 0.5384615384615384,
+        "support": 19.0
+      },
+      "accuracy": 0.9321136254212807,
+      "macro avg": {
+        "precision": 0.9421838991352386,
+        "recall": 0.8563479040969677,
+        "f1-score": 0.8781216592225907,
+        "support": 2077.0
+      },
+      "weighted avg": {
+        "precision": 0.9330301040633711,
+        "recall": 0.9321136254212807,
+        "f1-score": 0.9308631224988514,
+        "support": 2077.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        340,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        323,
+        6,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        4,
+        14,
+        316,
+        0,
+        0,
+        11,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        328,
+        16,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        29,
+        314,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        27,
+        9,
+        1,
+        308,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        1,
+        7,
+        7
+      ]
+    ]
+  }
+}

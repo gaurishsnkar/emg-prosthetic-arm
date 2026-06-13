@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+.venv/
+venv/
+env/
+
+# Dataset is larger than GitHub's normal 100 MB file limit.
+# Download/source details are documented in data/README.md.
+data/EMG-data.csv
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
